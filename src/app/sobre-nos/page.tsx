@@ -86,7 +86,7 @@ export default async function SobreNos() {
               className="text-center text-[23px] lg:text-[32px] font-semibold italic leading-[30px] lg:leading-[51px] text-orange py-3 px-4"
               dangerouslySetInnerHTML={{
                 __html:
-                  response?.content?.[0]?.politica?.replace(
+                  response?.content?.[0]?.politicaQualidade?.replace(
                     "Política",
                     "<strong>Política</strong>",
                   ) || "",
