@@ -4,7 +4,7 @@ export interface AboutResponse {
   content: {
     id: string;
     historico: string;
-    politica: string;
+    politicaQualidade: string;
     politicaAmbiental: string;
   }[]
 }
