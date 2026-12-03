@@ -1,12 +1,11 @@
 // Dados usados nas páginas de Política de Privacidade e Termos de Serviço.
-// PREENCHER os campos marcados com "PREENCHER" antes de publicar.
 export const legal = {
-  razaoSocial: "PREENCHER - razão social da Soft",
-  cnpj: "PREENCHER - CNPJ",
-  email: "PREENCHER - e-mail para pedidos de privacidade",
+  razaoSocial: "Soft Sistemas Eletrônicos Ltda.",
+  cnpj: "03.938.055/0001-35",
+  email: "contato@softeletronica.com.br",
   canalYoutube: "@softeletronica",
-  prazoGuarda: "PREENCHER - prazo de guarda dos dados",
+  prazoGuarda: "5 (cinco) anos",
   foro: "Pato Branco/PR",
-  atualizadoEm: "PREENCHER - data da última atualização",
+  atualizadoEm: "3 de dezembro de 2026",
   politicaFortics: "https://www.fortics.com.br/politica-de-privacidade/",
 };
