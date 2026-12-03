@@ -12,6 +12,9 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Soft Eletrônica",
   description: "Com uma visão clara e uma sólida experiência no setor de tecnologia eletrônica, a Soft Sistemas Eletrônicos foi fundada por um empreendedor que dedicou anos ao aprimoramento de suas habilidades em uma renomada empresa multinacional",
+  verification: {
+    google: "gX2np6L8_B7G_cljfhGz5SXQrdopbLwUwo4hvBC5hv0",
+  },
 };
 
 export const viewport: Viewport = {
