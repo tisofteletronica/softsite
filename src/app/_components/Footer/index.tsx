@@ -122,6 +122,14 @@ export function Footer() {
                       Política de Qualidade
                     </Link>
                   </li>
+                  <li>
+                    <Link href="/politica-de-privacidade">
+                      Política de Privacidade
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/termos-de-servico">Termos de Serviço</Link>
+                  </li>
                 </ul>
               </div>
             </div>
